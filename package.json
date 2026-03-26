@@ -1,0 +1,7 @@
+{
+  "name": "qr-redirect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Microsserviço de redirecionamento dinâmico via QR Code — Coração Canastra",
+  "license": "MIT"
+}
